@@ -2,7 +2,7 @@ Welcome to the matchers-ldt wiki!
 
 to use this lib in your maven project add to your pom
 ```
-<repositories>
+    <repositories>
         <repository>
             <id>jitpack.io</id>
             <url>https://jitpack.io</url>
